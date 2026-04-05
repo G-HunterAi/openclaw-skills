@@ -1,0 +1,15 @@
+{
+  "name": "dr-nora",
+  "display_name": "Dr. Nora Quinn",
+  "colors": {
+    "background": "#0a0a0a",
+    "text_primary": "#ffffff",
+    "text_accent": "#4fc3f7",
+    "overlay": "rgba(0,0,0,0.6)"
+  },
+  "fonts": {"headline": "Arial Bold", "body": "Arial"},
+  "logo_path": null,
+  "watermark_text": "Dr. Nora Quinn | LuxLifeRx.com",
+  "slide_duration_seconds": 4,
+  "transition": "crossfade"
+}

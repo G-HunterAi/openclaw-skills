@@ -1,0 +1,43 @@
+{
+  "channel": "dr-nora-quinn",
+  "generated": "2026-02-23",
+  "status": "READY_TO_SCHEDULE",
+  "notes": "Waiting for GENVIRAL_API_KEY + account IDs. Once provided, run list-accounts and update account_ids below.",
+  "account_ids": {
+    "instagram": "REPLACE_AFTER_SETUP",
+    "tiktok": "REPLACE_AFTER_SETUP"
+  },
+  "default_posting_time_utc": "21:00",
+  "posts": [
+    { "day": 1, "date": "2026-02-24", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Metabolic - Fasting insulin", "status": "pending" },
+    { "day": 2, "date": "2026-02-25", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Metabolic - Walk after dinner / GLUT4", "status": "pending" },
+    { "day": 3, "date": "2026-02-26", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Metabolic - Zone 2 cardio", "status": "pending" },
+    { "day": 4, "date": "2026-02-27", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Metabolic - ApoB vs LDL", "status": "pending" },
+    { "day": 5, "date": "2026-02-28", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Metabolic - Berberine vs Metformin", "status": "pending" },
+    { "day": 6, "date": "2026-03-01", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Metabolic - CGM glucose patterns", "status": "pending" },
+    { "day": 7, "date": "2026-03-02", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Metabolic - Sarcopenia muscle loss", "status": "pending" },
+    { "day": 8, "date": "2026-03-03", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Hormonal - Testosterone decline", "status": "pending" },
+    { "day": 9, "date": "2026-03-04", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Hormonal - Cortisol + sleep timing", "status": "pending" },
+    { "day": 10, "date": "2026-03-05", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Hormonal - Thyroid TSH range", "status": "pending" },
+    { "day": 11, "date": "2026-03-06", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Hormonal - DHEA-S decline", "status": "pending" },
+    { "day": 12, "date": "2026-03-07", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Hormonal - Estrogen bone density", "status": "pending" },
+    { "day": 13, "date": "2026-03-08", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Hormonal - Testosterone women", "status": "pending" },
+    { "day": 14, "date": "2026-03-09", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Hormonal - Growth hormone/IGF-1", "status": "pending" },
+    { "day": 15, "date": "2026-03-10", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Cognitive - Sleep + memory consolidation", "status": "pending" },
+    { "day": 16, "date": "2026-03-11", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Cognitive - Omega-3 DHA brain", "status": "pending" },
+    { "day": 17, "date": "2026-03-12", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Cognitive - Lion's Mane NGF", "status": "pending" },
+    { "day": 18, "date": "2026-03-13", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Cognitive - Exercise + BDNF", "status": "pending" },
+    { "day": 19, "date": "2026-03-14", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Cognitive - Magnesium L-threonate", "status": "pending" },
+    { "day": 20, "date": "2026-03-15", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Cognitive - Blood pressure + brain", "status": "pending" },
+    { "day": 21, "date": "2026-03-16", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Cognitive - Zone 2 + cognitive decline", "status": "pending" },
+    { "day": 22, "date": "2026-03-17", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Recovery - HRV explained", "status": "pending" },
+    { "day": 23, "date": "2026-03-18", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Recovery - Sleep architecture", "status": "pending" },
+    { "day": 24, "date": "2026-03-19", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Recovery - Magnesium glycinate sleep", "status": "pending" },
+    { "day": 25, "date": "2026-03-20", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Recovery - Sauna cardiovascular", "status": "pending" },
+    { "day": 26, "date": "2026-03-21", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Recovery - Cold therapy protocol", "status": "pending" },
+    { "day": 27, "date": "2026-03-22", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Recovery - Protein timing + recovery", "status": "pending" },
+    { "day": 28, "date": "2026-03-23", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Longevity - Biological age reversal", "status": "pending" },
+    { "day": 29, "date": "2026-03-24", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Longevity - NMN + NAD+ evidence", "status": "pending" },
+    { "day": 30, "date": "2026-03-25", "platform": "instagram", "source_file": "INSTAGRAM-CAPTION-PACK.md", "theme": "Longevity - Longevity stack synthesis", "status": "pending" }
+  ]
+}

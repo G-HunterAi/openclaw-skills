@@ -1,0 +1,6 @@
+workspace/renders/*
+workspace/previews/*
+workspace/exports/*
+!workspace/renders/.gitkeep
+!workspace/previews/.gitkeep
+!workspace/exports/.gitkeep

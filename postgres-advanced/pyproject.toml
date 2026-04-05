@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postgres-advanced"
+version = "0.2.0"
+description = "Production-grade Postgres backbone for OpenClaw agents"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1,<9",
+    "psycopg[binary]>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-mock>=3.12",
+]
+
+[project.scripts]
+pg = "pg_tool.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["pg_tool*"]
